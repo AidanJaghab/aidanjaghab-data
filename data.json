@@ -1,0 +1,216 @@
+{
+ "watch": [
+  "NVDA",
+  "AMD",
+  "MU"
+ ],
+ "asOfLine": "Prices: Nov 30 · Indexes: Nov 27 close · Rates: FRED",
+ "weiNote": "US and Europe: Nov 27 close. Nikkei: Nov 30 close.",
+ "items": [
+  {
+   "sym": "NVDA",
+   "val": "$148.18",
+   "arrow": "▼ 2.0%",
+   "color": "#F87171"
+  },
+  {
+   "sym": "AMD",
+   "val": "$433.57",
+   "arrow": "▲ 2.1%",
+   "color": "#34D399"
+  },
+  {
+   "sym": "MU",
+   "val": "MICRON",
+   "arrow": "▲ 5.0%",
+   "color": "#34D399"
+  },
+  {
+   "sym": "S&P 500",
+   "val": "7,297",
+   "arrow": "▲ 1.60%",
+   "color": "#34D399"
+  },
+  {
+   "sym": "NASDAQ",
+   "val": "24,129",
+   "arrow": "▲ 2.31%",
+   "color": "#34D399"
+  },
+  {
+   "sym": "DOW",
+   "val": "50,774",
+   "arrow": "▲ 1.18%",
+   "color": "#34D399"
+  },
+  {
+   "sym": "UST 10Y",
+   "val": "4.85%",
+   "arrow": "●",
+   "color": "#A1A1AA"
+  },
+  {
+   "sym": "FED FUNDS",
+   "val": "3.88%",
+   "arrow": "●",
+   "color": "#A1A1AA"
+  },
+  {
+   "sym": "UNEMP",
+   "val": "4.1%",
+   "arrow": "●",
+   "color": "#A1A1AA"
+  }
+ ],
+ "rates": [
+  {
+   "n": "Fed funds (effective)",
+   "id": "DFF",
+   "v": "3.88%",
+   "d": "11/26",
+   "u": "Policy rate behind cash yields"
+  },
+  {
+   "n": "3-month T-bill",
+   "id": "DGS3MO",
+   "v": "4.34%",
+   "d": "11/25",
+   "u": "Cash and short-term reserves"
+  },
+  {
+   "n": "2-year Treasury",
+   "id": "DGS2",
+   "v": "4.61%",
+   "d": "11/25",
+   "u": "Short bond ladders"
+  },
+  {
+   "n": "10-year Treasury",
+   "id": "DGS10",
+   "v": "4.85%",
+   "d": "11/25",
+   "u": "Benchmark for bonds and lending"
+  },
+  {
+   "n": "30-year Treasury",
+   "id": "DGS30",
+   "v": "5.24%",
+   "d": "11/25",
+   "u": "Long-duration income"
+  },
+  {
+   "n": "2s10s curve spread",
+   "id": "DGS10-DGS2",
+   "v": "+24 bp",
+   "d": "11/25",
+   "u": "Recession and rate signal"
+  },
+  {
+   "n": "10-year TIPS real yield",
+   "id": "DFII10",
+   "v": "2.73%",
+   "d": "11/25",
+   "u": "Return after inflation"
+  },
+  {
+   "n": "10-year breakeven inflation",
+   "id": "T10YIE",
+   "v": "2.15%",
+   "d": "11/27",
+   "u": "Market inflation outlook"
+  },
+  {
+   "n": "30-year fixed mortgage",
+   "id": "MORTGAGE30US",
+   "v": "7.21%",
+   "d": "11/25",
+   "u": "Home purchases and refinancing"
+  }
+ ],
+ "wei": [
+  {
+   "n": "S&P 500",
+   "r": "US",
+   "v": "7,297.49",
+   "ch": "+1.60%",
+   "c": "#34D399"
+  },
+  {
+   "n": "DOW JONES",
+   "r": "US",
+   "v": "50,774.94",
+   "ch": "+1.18%",
+   "c": "#34D399"
+  },
+  {
+   "n": "NASDAQ COMPOSITE",
+   "r": "US",
+   "v": "24,129.50",
+   "ch": "+2.31%",
+   "c": "#34D399"
+  },
+  {
+   "n": "NASDAQ 100",
+   "r": "US",
+   "v": "26,726.39",
+   "ch": "+2.61%",
+   "c": "#34D399"
+  },
+  {
+   "n": "RUSSELL 2000",
+   "r": "US",
+   "v": "2,750.30",
+   "ch": "+1.71%",
+   "c": "#34D399"
+  },
+  {
+   "n": "VIX",
+   "r": "US",
+   "v": "23.81",
+   "ch": "-11.16%",
+   "c": "#F87171"
+  },
+  {
+   "n": "US 10Y YIELD",
+   "r": "US",
+   "v": "4.94%",
+   "ch": "+8.8 bp",
+   "c": "#34D399"
+  },
+  {
+   "n": "GOLD",
+   "r": "US",
+   "v": "3,668.50",
+   "ch": "+2.91%",
+   "c": "#34D399"
+  },
+  {
+   "n": "FTSE 100",
+   "r": "UK",
+   "v": "10,699",
+   "ch": "+0.84%",
+   "c": "#34D399"
+  },
+  {
+   "n": "DAX 40",
+   "r": "GERMANY",
+   "v": "25,441",
+   "ch": "+0.90%",
+   "c": "#34D399"
+  },
+  {
+   "n": "IBEX 35",
+   "r": "SPAIN",
+   "v": "19,387",
+   "ch": "+1.72%",
+   "c": "#34D399"
+  },
+  {
+   "n": "NIKKEI 225",
+   "r": "JAPAN",
+   "v": "59,966",
+   "ch": "+2.32%",
+   "c": "#34D399"
+  }
+ ]
+}
