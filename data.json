@@ -5,7 +5,7 @@
   "MU"
  ],
  "asOfLine": "Prices: Dec 8 close · Rates: FRED",
- "weiNote": "US: Dec 8 close. Europe and Japan: latest close as of Dec 7.",
+ "weiNote": "US: Dec 8 close. Europe and Japan: latest close as of Dec 9.",
  "items": [
   {
    "sym": "NVDA",
@@ -180,38 +180,38 @@
   {
    "n": "GOLD",
    "r": "US",
-   "v": "3,775.20",
-   "ch": "-0.25%",
+   "v": "3,779.80",
+   "ch": "-0.46%",
    "c": "#F87171"
   },
   {
    "n": "FTSE 100",
    "r": "UK",
-   "v": "10,977",
-   "ch": "+0.01%",
-   "c": "#34D399"
+   "v": "10,952",
+   "ch": "-0.23%",
+   "c": "#F87171"
   },
   {
    "n": "DAX 40",
    "r": "GERMANY",
-   "v": "25,799",
-   "ch": "-0.45%",
+   "v": "25,759",
+   "ch": "-0.16%",
    "c": "#F87171"
   },
   {
    "n": "IBEX 35",
    "r": "SPAIN",
-   "v": "19,498",
-   "ch": "+0.16%",
-   "c": "#34D399"
+   "v": "19,400",
+   "ch": "-0.51%",
+   "c": "#F87171"
   },
   {
    "n": "NIKKEI 225",
    "r": "JAPAN",
-   "v": "59,623",
-   "ch": "-0.54%",
+   "v": "59,277",
+   "ch": "-1.23%",
    "c": "#F87171"
   }
  ],
- "updated": "2026-12-09T00:07Z"
+ "updated": "2026-12-09T06:09Z"
 }
