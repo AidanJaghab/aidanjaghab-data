@@ -4,44 +4,44 @@
   "AMD",
   "MU"
  ],
- "asOfLine": "Prices: Dec 8 close · Rates: FRED",
- "weiNote": "US: Dec 8 close. Europe and Japan: latest close as of Dec 9.",
+ "asOfLine": "Prices: Dec 9 close · Rates: FRED",
+ "weiNote": "US: Dec 9 close. Europe and Japan: latest close as of Dec 10.",
  "items": [
   {
    "sym": "NVDA",
-   "val": "$129.86",
-   "arrow": "▼ 0.8%",
-   "color": "#F87171"
+   "val": "$132.82",
+   "arrow": "▲ 2.3%",
+   "color": "#34D399"
   },
   {
    "sym": "AMD",
-   "val": "$418.96",
-   "arrow": "▼ 2.3%",
-   "color": "#F87171"
+   "val": "$437.85",
+   "arrow": "▲ 4.5%",
+   "color": "#34D399"
   },
   {
    "sym": "MU",
-   "val": "$665.15",
-   "arrow": "▼ 1.9%",
-   "color": "#F87171"
+   "val": "$739.08",
+   "arrow": "▲ 11.1%",
+   "color": "#34D399"
   },
   {
    "sym": "S&P 500",
-   "val": "7,257",
-   "arrow": "▲ 0.48%",
+   "val": "7,258",
+   "arrow": "▲ 0.01%",
    "color": "#34D399"
   },
   {
    "sym": "NASDAQ",
-   "val": "24,026",
-   "arrow": "▲ 0.84%",
+   "val": "24,063",
+   "arrow": "▲ 0.16%",
    "color": "#34D399"
   },
   {
    "sym": "DOW",
-   "val": "50,739",
-   "arrow": "▲ 0.63%",
-   "color": "#34D399"
+   "val": "50,735",
+   "arrow": "▼ 0.01%",
+   "color": "#F87171"
   },
   {
    "sym": "UST 10Y",
@@ -67,56 +67,56 @@
    "n": "Fed funds (effective)",
    "id": "DFF",
    "v": "3.89%",
-   "d": "12/7",
+   "d": "12/8",
    "u": "Policy rate behind cash yields"
   },
   {
    "n": "3-month T-bill",
    "id": "DGS3MO",
    "v": "4.37%",
-   "d": "12/7",
+   "d": "12/8",
    "u": "Cash and short-term reserves"
   },
   {
    "n": "2-year Treasury",
    "id": "DGS2",
-   "v": "4.79%",
-   "d": "12/7",
+   "v": "4.83%",
+   "d": "12/8",
    "u": "Short bond ladders"
   },
   {
    "n": "10-year Treasury",
    "id": "DGS10",
    "v": "5.01%",
-   "d": "12/7",
+   "d": "12/8",
    "u": "Benchmark for bonds and lending"
   },
   {
    "n": "30-year Treasury",
    "id": "DGS30",
-   "v": "5.37%",
-   "d": "12/7",
+   "v": "5.38%",
+   "d": "12/8",
    "u": "Long-duration income"
   },
   {
    "n": "2s10s curve spread",
    "id": "DGS10-DGS2",
-   "v": "+22 bp",
-   "d": "12/7",
+   "v": "+18 bp",
+   "d": "12/8",
    "u": "Recession and rate signal"
   },
   {
    "n": "10-year TIPS real yield",
    "id": "DFII10",
-   "v": "2.89%",
-   "d": "12/7",
+   "v": "2.88%",
+   "d": "12/8",
    "u": "Return after inflation"
   },
   {
    "n": "10-year breakeven inflation",
    "id": "T10YIE",
-   "v": "2.13%",
-   "d": "12/8",
+   "v": "2.11%",
+   "d": "12/9",
    "u": "Market inflation outlook"
   },
   {
@@ -131,87 +131,87 @@
   {
    "n": "S&P 500",
    "r": "US",
-   "v": "7,257.08",
-   "ch": "+0.48%",
+   "v": "7,258.07",
+   "ch": "+0.01%",
    "c": "#34D399"
   },
   {
    "n": "DOW JONES",
    "r": "US",
-   "v": "50,739",
-   "ch": "+0.63%",
-   "c": "#34D399"
+   "v": "50,735",
+   "ch": "-0.01%",
+   "c": "#F87171"
   },
   {
    "n": "NASDAQ COMPOSITE",
    "r": "US",
-   "v": "24,026",
-   "ch": "+0.84%",
+   "v": "24,063",
+   "ch": "+0.16%",
    "c": "#34D399"
   },
   {
    "n": "NASDAQ 100",
    "r": "US",
-   "v": "26,691",
-   "ch": "+0.90%",
+   "v": "26,852",
+   "ch": "+0.60%",
    "c": "#34D399"
   },
   {
    "n": "RUSSELL 2000",
    "r": "US",
-   "v": "2,716.49",
-   "ch": "-0.32%",
-   "c": "#F87171"
+   "v": "2,734.85",
+   "ch": "+0.68%",
+   "c": "#34D399"
   },
   {
    "n": "VIX",
    "r": "US",
-   "v": "21.83",
-   "ch": "-6.15%",
+   "v": "20.73",
+   "ch": "-5.04%",
    "c": "#F87171"
   },
   {
    "n": "US 10Y YIELD",
    "r": "US",
-   "v": "5.00%",
-   "ch": "+0.0 bp",
-   "c": "#A1A1AA"
+   "v": "4.94%",
+   "ch": "-6.7 bp",
+   "c": "#F87171"
   },
   {
    "n": "GOLD",
    "r": "US",
-   "v": "3,779.80",
-   "ch": "-0.46%",
+   "v": "3,797.90",
+   "ch": "-0.10%",
    "c": "#F87171"
   },
   {
    "n": "FTSE 100",
    "r": "UK",
-   "v": "10,952",
-   "ch": "-0.23%",
-   "c": "#F87171"
+   "v": "10,978",
+   "ch": "+0.24%",
+   "c": "#34D399"
   },
   {
    "n": "DAX 40",
    "r": "GERMANY",
-   "v": "25,759",
-   "ch": "-0.16%",
-   "c": "#F87171"
+   "v": "25,975",
+   "ch": "+0.84%",
+   "c": "#34D399"
   },
   {
    "n": "IBEX 35",
    "r": "SPAIN",
-   "v": "19,400",
-   "ch": "-0.51%",
-   "c": "#F87171"
+   "v": "19,467",
+   "ch": "+0.35%",
+   "c": "#34D399"
   },
   {
    "n": "NIKKEI 225",
    "r": "JAPAN",
-   "v": "59,277",
-   "ch": "-1.23%",
-   "c": "#F87171"
+   "v": "59,854",
+   "ch": "+0.84%",
+   "c": "#34D399"
   }
  ],
- "updated": "2026-12-09T06:09Z"
+ "updated": "2026-12-10T04:11Z"
 }
